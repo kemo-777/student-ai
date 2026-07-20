@@ -1,4 +1,5 @@
 streamlit
+g4f
 openai
 python-dotenv
 requests
